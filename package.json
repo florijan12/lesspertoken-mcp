@@ -1,0 +1,14 @@
+{
+  "name": "lesspertoken-mcp",
+  "version": "1.0.0",
+  "description": "MCP server with live LLM API prices: Claude, GPT, Gemini and open models on every route, plus workload cost estimates.",
+  "type": "module",
+  "bin": { "lesspertoken-mcp": "index.js" },
+  "files": ["index.js", "lib.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "llm", "pricing", "claude", "openai", "gemini", "openrouter", "cost"],
+  "homepage": "https://lesspertoken.com/mcp/",
+  "repository": { "type": "git", "url": "git+https://github.com/florijan12/lesspertoken-mcp.git" },
+  "license": "MIT",
+  "author": "LessPerToken (https://lesspertoken.com)"
+}
