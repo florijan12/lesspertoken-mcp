@@ -1,5 +1,7 @@
 # LessPerToken MCP server: live LLM API prices
 
+<!-- mcp-name: io.github.florijan12/lesspertoken-mcp -->
+
 Ask Claude, Cursor or any MCP client what a model costs, where it's cheapest and what your workload would cost per month. Prices for Claude, GPT, Gemini and open models (DeepSeek, Qwen, Kimi, GLM and more) on every route, checked twice a day by [LessPerToken](https://lesspertoken.com/).
 
 - **Remote (no install):** `https://lesspertoken.com/mcp`

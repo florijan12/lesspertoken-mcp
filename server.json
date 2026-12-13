@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.florijan12/lesspertoken-mcp",
+  "title": "LessPerToken LLM prices",
+  "description": "Live LLM API prices for Claude, GPT, Gemini and open models on every route, plus cost estimates.",
+  "repository": {
+    "url": "https://github.com/florijan12/lesspertoken-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lesspertoken.com/mcp"
+    }
+  ]
+}
